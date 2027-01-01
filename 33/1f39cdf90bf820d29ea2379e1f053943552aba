@@ -1,0 +1,14 @@
+third.md
+  h_96aeeffd841ada 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "331f39cdf90bf820d29ea2379e1f053943552aba",
+  "prompts": {},
+  "humans": {
+    "h_96aeeffd841ada": {
+      "author": "gvart <17303517+gvart@users.noreply.github.com>"
+    }
+  }
+}
